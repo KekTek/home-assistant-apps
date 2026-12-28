@@ -1,0 +1,27 @@
+name: Najjar
+version: "1.0.27"
+slug: najjar
+description: Persoonlijke app.
+arch:
+  - amd64
+startup: application
+boot: auto
+init: true
+ingress: false
+backup: cold
+watchdog: http://[HOST]:[PORT:8090]/up
+webui: http://[HOST]:[PORT:8090]
+ports:
+  8090/tcp: 8090
+ports_description:
+  8090/tcp: Webinterface
+map:
+  - type: share
+    read_only: true
+options:
+  app_url: http://homeassistant.local:8090
+  timezone: Europe/Amsterdam
+schema:
+  app_url: url
+  timezone: str
+image: ghcr.io/kektek/najjar

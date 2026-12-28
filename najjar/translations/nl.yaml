@@ -1,0 +1,7 @@
+configuration:
+  app_url:
+    name: App-URL
+    description: Het adres waarop je de app opent, bijvoorbeeld http://homeassistant.local:8090 of het Tailscale-adres.
+  timezone:
+    name: Tijdzone
+    description: Tijdzone voor PHP en de planner. Standaard Europe/Amsterdam.

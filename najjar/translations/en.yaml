@@ -5,3 +5,18 @@ configuration:
   timezone:
     name: Timezone
     description: Timezone for PHP and the scheduler. Defaults to Europe/Amsterdam.
+  smtp_host:
+    name: Mail server
+    description: SMTP server for reminders by email. Leave empty to send no email.
+  smtp_port:
+    name: Mail port
+    description: Usually 587, or 465. Defaults to 587.
+  smtp_username:
+    name: Mail username
+    description: Often your full email address.
+  smtp_password:
+    name: Mail password
+    description: For Gmail, use an app password.
+  mail_from:
+    name: Sender address
+    description: Defaults to the mail username.

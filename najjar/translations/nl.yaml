@@ -5,3 +5,18 @@ configuration:
   timezone:
     name: Tijdzone
     description: Tijdzone voor PHP en de planner. Standaard Europe/Amsterdam.
+  smtp_host:
+    name: Mailserver
+    description: SMTP-server voor herinneringen per e-mail. Leeg laten betekent geen e-mail.
+  smtp_port:
+    name: Mailpoort
+    description: Meestal 587, of 465. Standaard 587.
+  smtp_username:
+    name: Gebruikersnaam mail
+    description: Vaak je volledige e-mailadres.
+  smtp_password:
+    name: Wachtwoord mail
+    description: Gebruik bij Gmail een app-wachtwoord.
+  mail_from:
+    name: Afzender
+    description: Standaard de gebruikersnaam van de mail.

@@ -1,5 +1,5 @@
 name: Najjar
-version: "1.0.32"
+version: "1.0.33"
 slug: najjar
 description: Persoonlijke app.
 arch:
@@ -29,4 +29,5 @@ schema:
   smtp_username: str?
   smtp_password: password?
   mail_from: email?
+  mcp_token: password?
 image: ghcr.io/kektek/najjar

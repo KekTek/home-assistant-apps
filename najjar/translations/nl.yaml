@@ -20,3 +20,6 @@ configuration:
   mail_from:
     name: Afzender
     description: Standaard de gebruikersnaam van de mail.
+  mcp_token:
+    name: Sleutel voor Claude
+    description: Minstens 32 tekens. Leeg laten betekent geen toegang voor Claude.

@@ -20,3 +20,6 @@ configuration:
   mail_from:
     name: Sender address
     description: Defaults to the mail username.
+  mcp_token:
+    name: Claude access key
+    description: At least 32 characters. Leave empty to keep Claude out.
